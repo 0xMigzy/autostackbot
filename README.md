@@ -22,6 +22,32 @@ card to approve. (Telegram buttons only take web links, so the button opens a ti
 
 AutoStack's alerts are information only.
 
+## For recruiters
+
+**AutoStack**: a Telegram bot and mini app that buys crypto on a schedule from a Tangem hardware wallet. The user approves every buy with a tap of their card.
+
+**Problem it solves:** Tangem's MCP gives wallet and swap tools but no recurring buys. AutoStack adds dollar-cost averaging without ever holding the user's keys or funds.
+
+**My role:** I analysed Tangem MCP's APIs and their limits, wrote the specs, user flows and safety rules, and built the bot and the demo mini app.
+
+**Tech stack:** Node.js, Model Context Protocol (Tangem MCP), grammY (Telegram), React, Vite, Tailwind CSS, Radix UI, TypeScript, GitHub Pages
+
+**Architecture**
+
+```text
+Schedule due ──▶ AutoStack bot ──▶ Tangem MCP (best swap price) ──▶ buy prepared in Tangem
+                                                                        │
+                    Telegram "Your buy is ready" ──▶ user taps card in Tangem ──▶ swap done
+```
+
+**Highlights**
+- Ran a **real 10 USDC → HYPE swap** end to end.
+- AutoStack never signs: no funds move until the user approves in Tangem.
+
+**Links:** [Demo video](https://youtube.com/shorts/AcDrbXn_oiw) · [Demo mini app](https://0xmigzy.github.io/autostackbot/) · [Open in Telegram](https://t.me/AutoStackTangemBot/demo)
+
+---
+
 ## How it works
 
 <table>
