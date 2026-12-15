@@ -77,7 +77,7 @@ even when the bot itself is offline. Source: [`demo-miniapp/`](demo-miniapp/).
 
 ## Setup
 
-1. Install Node.js 20.12 or newer from <https://nodejs.org>, then get the code:
+1. Install Node.js 22 or newer from <https://nodejs.org>, then get the code:
 
    ```
    git clone https://github.com/0xMigzy/autostackbot.git
