@@ -1,5 +1,7 @@
 # AutoStack
 
+[![CI](https://github.com/0xMigzy/autostackbot/actions/workflows/ci.yml/badge.svg)](https://github.com/0xMigzy/autostackbot/actions/workflows/ci.yml)
+
 Auto-buy crypto every week from your Tangem wallet. Tap your card, stack your coins.
 
 <p align="center"><a href="https://youtube.com/shorts/AcDrbXn_oiw"><img src="docs/media/demo.gif" width="300" alt="AutoStack demo: a 10 USDC to HYPE buy approved with a Tangem card tap"></a></p>
