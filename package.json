@@ -4,7 +4,7 @@
   "description": "AutoStack: a Telegram bot for weekly crypto buys from your Tangem wallet. You approve every buy in Tangem.",
   "scripts": {
     "start": "node index.js",
-    "inspect": "node inspect.js",
+    "inspect": "node scripts/inspect.js",
     "test": "node --test",
     "samples": "node scripts/samples.js",
     "setup": "node scripts/setup.js",
