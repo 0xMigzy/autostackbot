@@ -86,6 +86,10 @@ even when the bot itself is offline. Source: [`demo-miniapp/`](demo-miniapp/).
 
    (No git? On the GitHub page, click **Code → Download ZIP**, unzip it and open a terminal in that folder.)
    Each person runs their own copy, with their own bot, their own Tangem wallet and their own keys.
+
+   Using a Node version manager? `.nvmrc` in this folder sets Node 22. With nvm on macOS or Linux, run
+   `nvm install` once, then `nvm use` in each new terminal. nvm for Windows 2 (shim mode) and fnm can also
+   pick it up automatically.
 2. **Create your bot:** in Telegram, open [@BotFather](https://t.me/BotFather), send `/newbot`, pick a name
    (e.g. AutoStack) and a username ending in `bot`. BotFather replies with a token like `123456789:AA…`.
 3. **Inline mode (optional, for posting share cards from any chat):** in @BotFather send `/setinline`,
